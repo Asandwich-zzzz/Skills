@@ -2,7 +2,9 @@
 
 ## EmoteLab Atlas Match
 
-**把角色设定图做成 EmoteLab 中可加载的 CoffeeBean 角色。** 这个 Codex Skill 把图鉴检索、整角生图、透明拆件、脚本导入和表情导出串成一套流程。可以只用它找部件，也可以从一张角色图开始做完整角色。
+> 给 Codex 一张角色设定图，让它帮你做成能在 EmoteLab 里动起来、还能批量导出表情包的 CoffeeBean 角色。
+
+这个 Codex Skill 把图鉴检索、整角生图、透明拆件、脚本导入和表情导出串成一套流程。可以只用它找部件，也可以从一张角色图开始做完整角色。
 
 [查看 Skill 入口](emotelab-atlas-match/SKILL.md)
 

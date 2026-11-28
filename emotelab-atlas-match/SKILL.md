@@ -34,15 +34,15 @@ CoffeeBean 整角生图和拆件叠合均按不露颈肤处理。让衣领、内
 
 ### 头发和兽耳的导入默认摆放
 
-以下默认值取 Ilaine-CoffeeBean 和 Codex-Gray-Mouse-Tactical-V7-IlaineFit 保存参数的逐项平均。脚本生成 CoffeeBean 角色 JSON 时，对本次导入且已启用的兼容部件，自动将对应行写入 `CodexPartTransforms`。前发用于 `FrameHairExtended_Custom`，后发用于 `BackHair_1_Custom`，左右兽耳用于 `AnimalEar_B_Custom`。
-用户指定的摆放值、已有的已调参数或本次定稿的锚点校准结果优先。按部件键合并，保留其他部件的数据和已有格式头；新建字段时首行为 `1`，每行用制表符分隔，保存后回读核对。第 5 个数值字段沿用两份源配置的共同值。
+以下默认值取 Codex-Gray-Mouse-Tactical-V7-Light 当前保存的部件变换。脚本生成 CoffeeBean 角色 JSON 时，对本次导入且已启用的兼容部件，自动将对应行写入 `CodexPartTransforms`。前发用于 `FrameHairExtended_Custom`，后发用于 `BackHair_1_Custom`，左右兽耳用于 `AnimalEar_B_Custom`。
+用户指定的摆放值、已有的已调参数或本次定稿的锚点校准结果优先。按部件键合并，保留其他部件的数据和已有格式头；新建字段时首行为 `1`，每行用制表符分隔，保存后回读核对。第 5 个数值字段沿用该角色的原值。
 
 ```text
 1
-FrontHair_AngleXY	1.195	1.085	0	1.25	15	0
-AnimalEarF_Left1	0.94	0.995	-0.95	5.35	31	-8
-AnimalEarF_Right1	0.94	0.995	0.65	5.35	31	8
-BackHair_AngleXY	1.29	1.06	0.1	2.2	15	0
+FrontHair_AngleXY	1.01	0.98	0	0.6	15	0
+AnimalEarF_Left1	0.92	0.86	-0.7	4.6	31	-4
+AnimalEarF_Right1	0.92	0.86	0.4	4.6	31	4
+BackHair_AngleXY	1.32	1.11	0.2	2.7	15	0
 ```
 
 **尾巴贴图**：自绘尾巴采用直向下垂的中性形态。尾根在上，尾尖在下，沿同一条竖直中轴。避免把侧弯、上翘或卷曲画进贴图。对照原生槽位保留尾根锚点，摆动交给骨架。
